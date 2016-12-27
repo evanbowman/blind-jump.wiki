@@ -1,0 +1,1 @@
+This wiki details the Blind Jump engine's Lua API, in case you want to change the game's scripts, or even to create your own game!
