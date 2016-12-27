@@ -18,3 +18,4 @@ classes["Rock"] = {
     end
 }
 ```
+A class is basically just a table that contains unique event handlers. The only callback necessary in the table is onCreate, the others are optional (and should be left out if the are empty, as function calls have performance overhead).
