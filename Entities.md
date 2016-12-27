@@ -19,3 +19,5 @@ classes["Rock"] = {
 }
 ```
 A class is basically just a table that contains unique event handlers. The only callback necessary in the table is onCreate, the others are optional (and should be left out if the are empty, as function calls have performance overhead).
+
+The 'this' parameter passed to each event handler in the class is each an instance created from the class, so that it can be passed to other functions in the entity API.
