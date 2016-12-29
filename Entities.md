@@ -22,4 +22,4 @@ A class is basically just a table that contains unique event handlers. The only 
 
 Each entity created from the defined class will be passed via the `this` parameter to the corresponding functions defined in the class table when an event occurs.
 
-The additional parameter `dt` for `onUpdate` holds the delta time between update loops, because the engine does not use a fixed time step for logic updates. The logic loop runs in its own thread, and is therefore independent of frame rate, but you can use system.setLogicUpdateLimit(microseconds), which calculates and inserts a delay between logic updates and can be used to establish a fixed time step.
+The additional parameter `dt` for `onUpdate` holds the delta time between update loops, because the engine does not by default use a fixed time step for logic updates (but can be configured to do so, see here).
