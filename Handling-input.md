@@ -1,7 +1,7 @@
 The engine provides some simple abstractions for getting keyboard input:
 ```lua
 --[[ This line checks whether the left arrow key is pressed
-     and stores the result in 'left']]
+     and stores the result in 'left' ]]
 left = input.keyPressed(input.key.left)
 ```
 
