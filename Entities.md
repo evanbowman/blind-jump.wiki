@@ -9,7 +9,7 @@ classes["Rock"] = {
 
     end,
 
-    onUpdate = function(this)
+    onUpdate = function(this, dt)
 
     end,
     
@@ -20,4 +20,6 @@ classes["Rock"] = {
 ```
 A class is basically just a table that contains unique event handlers. The only callback necessary in the table is onCreate, the others are optional (and should be left out if the are empty, as function calls have performance overhead).
 
-The 'this' parameter passed to each event handler in the class is each an instance created from the class, so that it can be passed to other functions in the entity API.
+Each entity created from the defined class will be passed via the `this` parameter to the corresponding functions defined in the class table when an event occurs.
+
+The additional parameter `dt` for `onUpdate` holds the delta time between update loops, because the engine does not use a fixed time step for logic updates.
